@@ -33,7 +33,7 @@ function LoginPage() {
         onSubmit={handleSubmit}
         className="bg-white p-8 rounded-xl shadow w-full max-w-sm"
       >
-        <h1 className="text-2xl font-bold mb-6 text-center">Welcome to youbloom</h1>
+        <h1 className="text-2xl font-bold mb-6 text-center">Welcome to Youbloom</h1>
 
         <label htmlFor="phone" className="block text-sm font-medium mb-1">
           Phone number
