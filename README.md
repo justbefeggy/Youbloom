@@ -1,16 +1,39 @@
-# React + Vite
+# youbloom React Demo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A small React app with a login page, a searchable user list and a user detail page.
 
-Currently, two official plugins are available:
+## Features
+- Login with phone number validation (country code required)
+- Protected routes with login state kept in localStorage
+- User list fetched from JSONPlaceholder, with loading and error states
+- Live search that filters by name
+- Detail page for each user, with a link back to the list
+- Unit and component tests
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech
+React (JavaScript), Vite, React Router, Context API, Tailwind CSS, Vitest, React Testing Library
 
-## React Compiler
+## Setup
+1. Clone the repo and open the folder
+2. `npm install`
+3. `npm run dev` and open http://localhost:5173
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Login
+Use the demo number: `+254712345678`
+Any other correctly formatted number shows "not registered" (mock logic).
 
-## Expanding the ESLint configuration
+## Tests
+`npx vitest run`
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project structure
+- `src/pages`: Login, Main, Detail
+- `src/components`: ProtectedRoute
+- `src/context`: AuthContext
+- `src/services`: API calls
+- `src/utils`: phone validation
+- `src/tests`: unit tests
+
+## What I'd improve
+- Real OTP login instead of a fixed demo number
+- Country code dropdown
+- Pagination for large lists
